@@ -4,6 +4,10 @@ A complete small-business WordPress site for a Columbus, Ohio plumber that speci
 
 ![The hero, then the cutaway price finder: picking a problem lights up that run of pipe and prints its work-order ticket with the flat price](.github/readme/scroll.gif)
 
+**Case study (72 s)** · click the frame to play
+
+[![Ridgeline Plumbing case study video, 72 seconds](.github/readme/case-study-poster.jpg)](https://isaiahbjork.github.io/ridgeline-wordpress/wp-content/uploads/case-study.mp4)
+
 **Live (static export):** https://isaiahbjork.github.io/ridgeline-wordpress/
 
 GitHub Pages can't run PHP, so the live link is a static export of the real install, and that export is what this branch's root holds. The WordPress source (theme, plugin, seed content and build scripts) is in [`source/`](source/). On the export, the booking form explains that nothing was sent; on the WordPress install it works normally.
