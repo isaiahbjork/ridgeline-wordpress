@@ -30,7 +30,7 @@ $cols = array(
 <div class="rl-footer__base">
   <a class="rl-brand rl-brand--light" href="<?php echo ridgeline_url(); ?>"><?php echo ridgeline_logo_mark(); ?><span class="rl-brand__text"><span class="rl-brand__name">Ridgeline</span><span class="rl-brand__sub">Plumbing &amp; Drain</span></span></a>
   <p><?php echo RIDGELINE_LICENSE; ?> · Licensed, bonded and insured · 3456 Fishinger Road, Upper Arlington</p>
-  <p>© <span data-rl-year>2026</span> Ridgeline Plumbing &amp; Drain · <a href="<?php echo ridgeline_url( 'privacy/' ); ?>">Privacy</a> · <a href="<?php echo ridgeline_url( 'home-plan-terms/' ); ?>">Home Plan terms</a> · Crew photos AI-generated for this site · House and street photos via Unsplash</p>
+  <p>© <span data-rl-year>2026</span> Ridgeline Plumbing &amp; Drain · <a href="<?php echo ridgeline_url( 'privacy/' ); ?>">Privacy</a> · <a href="<?php echo ridgeline_url( 'home-plan-terms/' ); ?>">Home Plan terms</a> · Crew photos AI-generated for this site · House and street photos via Unsplash · Names, reviews and figures on this site are illustrative</p>
 </div>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
