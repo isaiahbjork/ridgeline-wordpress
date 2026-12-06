@@ -1,0 +1,632 @@
+[
+ {
+  "slug": "drain-cleaning",
+  "name": "Drain cleaning",
+  "h1": "Drain cleaning in Columbus",
+  "price": "$149",
+  "price_note": "flat, one drain",
+  "time": "45–60 min on site",
+  "lede": "Slow sinks, a tub that holds water, a floor drain that gurgles when the washer empties. We clear the line, run water through it, and tell you straight whether it will be back.",
+  "signs": [
+   {
+    "t": "Sink drains slower every week",
+    "d": "Grease and soap build up in the trap and branch line, so the opening shrinks a little every day."
+   },
+   {
+    "t": "Tub holds water while you shower",
+    "d": "Hair and soap knot around the stopper or settle in the drum trap under a pre-war tub."
+   },
+   {
+    "t": "Gurgling when the washer drains",
+    "d": "Laundry water is pushing air past a partial clog, or the vent is blocked."
+   },
+   {
+    "t": "Floor drain smells like sewer",
+    "d": "The trap has dried out or the line is partly blocked, letting sewer gas back into the basement."
+   },
+   {
+    "t": "Two fixtures back up together",
+    "d": "If the tub rises when the toilet flushes, the blockage is further down, most likely in the main."
+   },
+   {
+    "t": "Drain cleaner bottle didn’t help",
+    "d": "Caustic cleaners burn a channel through the clog, then sit in old pipe and eat at it."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Find which line is blocked",
+    "d": "We run water at nearby fixtures to see whether it’s one drain or the branch they share. That tells us where to go in."
+   },
+   {
+    "t": "Clear it from the right spot",
+    "d": "Most clogs come out through the trap or a cleanout, not the overflow. We cable the line, then flush it with hot water until it runs at full speed."
+   },
+   {
+    "t": "Show you what came out",
+    "d": "You see what we pulled, and the camera picture if it’s still slow. Then we tell you if the pipe itself is the problem."
+   }
+  ],
+  "rates": [
+   {
+    "name": "Drain cleaning",
+    "price": "from $149"
+   },
+   {
+    "name": "Main line clearing from the cleanout",
+    "price": "$289"
+   },
+   {
+    "name": "Sewer camera inspection with locating",
+    "price": "$199"
+   }
+  ],
+  "sections": [
+   {
+    "h": "Why old Columbus drains clog",
+    "p": [
+     "Most of the houses we work in were plumbed before plastic. A 1920s foursquare in Clintonville or Grandview drains through galvanized branches into a cast-iron stack. Both rust and scale from the inside, and the rough surface catches grease and hair that would slide through PVC. Over the decades a two-inch kitchen line can close down to the width of a finger, and each clog comes back faster. Clearing it buys time. It doesn’t make the pipe new.",
+     "Under older tubs there’s often a drum trap, a metal canister set into the floor that collects hair. Basement floor drains in pre-1960 houses run straight into the main, so when the main slows, the floor drain is where you see it first. That’s why we ask where the water comes up before we pick a tool. A sink clog is a $149 visit. Water at the floor drain usually means the main, which is a different job."
+    ]
+   },
+   {
+    "h": "What $149 covers, and what it doesn’t",
+    "p": [
+     "$149 is a flat price for one drain we can reach from the trap or a cleanout: a kitchen or bathroom sink, a tub, a shower or a laundry standpipe. It covers cabling, a hot-water flush and a test. If it’s still slow after clearing, the camera goes in before we leave. If a second drain needs work, we price it first and you decide.",
+     "It doesn’t cover the main sewer line, which is $289 from the cleanout because it takes a bigger machine and a longer cable. It doesn’t cover drains with no access either, where we’d have to pull a toilet or open a wall. If you have no cleanout, we’ll quote one. And we won’t sell you hydro-jetting for a hair clog. Jetting is for grease-packed kitchen lines and heavy scale, and we’ll show you on camera first."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do you charge per drain?",
+    "a": "Yes. $149 covers one accessible drain, flat, parts and labor. If a second drain is slow, we price it before we touch it. If the problem turns out to be the main line, we stop, show you why, and quote the $289 main line clearing instead."
+   },
+   {
+    "q": "Is the $89 diagnostic charged on top?",
+    "a": "No. If you book a drain cleaning, the price is the price. The $89 diagnostic visit is for when you don’t know what’s wrong, and it’s waived when you approve the repair. There’s no trip charge anywhere in our service area."
+   },
+   {
+    "q": "Should I try a bottle of drain cleaner first?",
+    "a": "We’d rather you didn’t. Caustic cleaners rarely clear a real blockage, and they sit in the trap eating at old galvanized and cast-iron pipe. A plunger is worth a try, and so is pulling the tub stopper and cleaning the hair off it. If neither works, call us."
+   },
+   {
+    "q": "How do I keep it from coming back?",
+    "a": "Wipe greasy pans into the trash before washing them, and put a $5 hair strainer in the tub. It does more than anything we sell. If the same drain still clogs twice a year, the pipe is the problem, and we’ll show you the camera picture and what replacing that section would cost."
+   }
+  ],
+  "evidence": "trap",
+  "evidence_caption": "A kitchen sink trap cut in half: grease packed into the bend, with a pencil-width channel left for the water.",
+  "related": [
+   "sewer-lines",
+   "fixtures"
+  ]
+ },
+ {
+  "slug": "water-heaters",
+  "name": "Water heaters",
+  "h1": "Water heater repair in Columbus",
+  "price": "$189",
+  "price_note": "thermocouple or igniter, parts and labor",
+  "time": "1–2 hours on site",
+  "lede": "No hot water, rusty water, or a puddle under the tank. Most of the time it’s a part, not the heater, and we’ll tell you which before you spend $1,850.",
+  "signs": [
+   {
+    "t": "No hot water at all",
+    "d": "On gas it’s usually a worn thermocouple or igniter; on electric, a burnt element or a tripped reset."
+   },
+   {
+    "t": "Hot water runs out fast",
+    "d": "A failed lower element on an electric tank, or a gas tank half full of hard-water sediment."
+   },
+   {
+    "t": "Rusty or brown hot water",
+    "d": "The anode rod is used up, and the tank has started rusting from the inside."
+   },
+   {
+    "t": "Popping or rumbling while heating",
+    "d": "Scale on the bottom of the tank traps water that boils through it in bursts."
+   },
+   {
+    "t": "Water pooling under the tank",
+    "d": "A fitting or relief valve can be fixed; a leaking tank can’t."
+   },
+   {
+    "t": "Pilot won’t stay lit",
+    "d": "If the flame dies the moment you let go of the knob, it’s almost always the thermocouple."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Test before we touch anything",
+    "d": "We check the gas or power, burner or elements, relief valve and venting. The serial number tells us the tank’s real age."
+   },
+   {
+    "t": "Repair it if it’s worth it",
+    "d": "Thermocouples, igniters, elements and gas valves are on the truck. You get the flat price first, and most repairs take under an hour."
+   },
+   {
+    "t": "Replace it properly when it isn’t",
+    "d": "If the tank is leaking or worn out, a 50-gallon gas swap is $1,850 with the permit. We haul the old one away and meet the inspector."
+   }
+  ],
+  "rates": [
+   {
+    "name": "Thermocouple or igniter replacement",
+    "price": "$189"
+   },
+   {
+    "name": "Electric element replacement",
+    "price": "$229"
+   },
+   {
+    "name": "Water heater flush and inspection",
+    "price": "$129"
+   },
+   {
+    "name": "50-gallon gas water heater installed with permit",
+    "price": "$1,850"
+   }
+  ],
+  "sections": [
+   {
+    "h": "Repair or replace: how we decide",
+    "p": [
+     "Age comes first. A tank water heater in Columbus usually lasts 10 to 13 years, less on hard water if nobody has ever flushed it. The age is coded in the serial number, and we read it to you. If the tank itself is leaking, nothing fixes that. If it’s dry and a part has failed, the part is usually the better buy. A $189 thermocouple on an eight-year-old tank is an easy call. A $340 gas valve on a fourteen-year-old tank usually isn’t.",
+     "Sometimes the right answer is to leave it alone. If the tank is sound and the anode rod still has metal on it, age alone is no reason to replace a heater. Mike and Lauren in Hilliard had two quotes for a new tank before we found a $40 part. Our plumbers are salaried, so nobody here earns more for selling you a heater you don’t need."
+    ]
+   },
+   {
+    "h": "What $1,850 gets you",
+    "p": [
+     "A 50-gallon gas tank from a major maker, with new gas and water connections, a new relief valve and discharge pipe, and the venting brought up to code. We pull the permit with Columbus or your suburb, and meet the inspector. The old tank leaves on our truck. Most swaps take about three hours, and we carry 40- and 50-gallon tanks, so Luis or another plumber can usually do it the same day.",
+     "Where the price would be different, we say so before you book: tankless conversions, a heater moved to a new spot, a 75-gallon tank, electric tanks. New heaters carry the maker’s warranty plus our own two-year labor warranty, so a fitting of ours that drips in month eighteen gets fixed free. Repairs carry our one-year guarantee on parts and labor."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How do I know how old my water heater is?",
+    "a": "Find the serial number on the label on the side of the tank. Most makers code the year and month into its first few characters, and each brand does it differently. Read it to whoever answers when you call, and we’ll tell you the age before anyone comes out."
+   },
+   {
+    "q": "Is a flush worth $129?",
+    "a": "On Columbus water, yes, if the tank is under about eight years old. A yearly flush pulls the sediment out before it hardens, and we check the anode rod and relief valve on the same visit. On an old tank that’s never been flushed, we may tell you not to start, because loosened scale can jam the drain valve."
+   },
+   {
+    "q": "Can you fix my tankless heater?",
+    "a": "Yes. Most tankless calls are scale in the heat exchanger or a clogged inlet filter, and both are fixed with a descale and a cleaning, quoted flat on the visit. If the unit needs a control board or a fan, we tell you the part price before ordering it."
+   },
+   {
+    "q": "Should I switch to tankless?",
+    "a": "Maybe. A tankless heater saves space and doesn’t run out, but it costs more to install, often needs a bigger gas line in an older house, and needs descaling on Columbus water. If you have a working 50-gallon tank in a 1920s basement, we usually say replace like for like. We’ll quote both if you like."
+   }
+  ],
+  "evidence": "anode",
+  "evidence_caption": "Two anode rods side by side: a new one, and one eaten down to bare wire after nine years on Columbus water.",
+  "related": [
+   "leak-repair",
+   "emergency-plumbing"
+  ]
+ },
+ {
+  "slug": "sewer-lines",
+  "name": "Sewer lines",
+  "h1": "Sewer line cleaning and repair in Columbus",
+  "price": "$199",
+  "price_note": "camera inspection with locating · main line clearing $289",
+  "time": "1–2 hours on site",
+  "lede": "Water coming up the basement floor drain is almost never the floor drain’s fault. It’s the line to the street, and in older Columbus neighborhoods that usually means clay pipe and tree roots.",
+  "signs": [
+   {
+    "t": "Water at the floor drain",
+    "d": "The lowest opening in the house is where a blocked main shows first, often after laundry or showers."
+   },
+   {
+    "t": "Toilet bubbles when the tub drains",
+    "d": "Air pushed back up through the toilet means the line they share is partly blocked."
+   },
+   {
+    "t": "Every drain slow at once",
+    "d": "One slow sink is a branch clog, but the whole house slowing together points to the main."
+   },
+   {
+    "t": "Backups after heavy rain",
+    "d": "Cracked joints let groundwater in, and the city main can surge back toward the house in storms."
+   },
+   {
+    "t": "A big tree near the line",
+    "d": "Maples and sycamores send roots into clay joints for water, usually between the house and the sidewalk."
+   },
+   {
+    "t": "Sewer smell in the yard",
+    "d": "A broken lateral can leak below the lawn, leaving a wet patch or a smell near the cleanout."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Clear it from the cleanout",
+    "d": "We run a cutting head through the main from the basement cleanout. Roots come out in pieces, and the water drains before we move on."
+   },
+   {
+    "t": "Put the camera down",
+    "d": "Dan or the plumber on your job runs the camera out to the city main. You watch the screen with us and keep the recording."
+   },
+   {
+    "t": "Locate it and price options",
+    "d": "If there’s a break, we mark its spot and depth on the lawn. You get flat prices for yearly clearing, lining, or replacing the section."
+   }
+  ],
+  "rates": [
+   {
+    "name": "Main line clearing from the cleanout",
+    "price": "$289"
+   },
+   {
+    "name": "Sewer camera inspection with locating",
+    "price": "$199"
+   },
+   {
+    "name": "Home Plan",
+    "price": "$179/yr"
+   }
+  ],
+  "sections": [
+   {
+    "h": "Clay laterals, roots and old cast iron",
+    "p": [
+     "Columbus houses built before about 1960 usually run cast iron from the basement to just outside the foundation, then vitrified clay to the main. Clay was laid in two- or three-foot sections with mortar joints, and every joint is a way in for a root. In Clintonville, Upper Arlington and Bexley, with their big old maples, we pull roots out of clay most weeks. Cast iron fails differently: it scales up and cracks along the bottom.",
+     "In Columbus and most of the suburbs around it, the lateral is the homeowner’s responsibility all the way to the city main, sometimes including the stretch under the street. When it breaks, the bill is yours. That’s why we camera the whole run, not just the first few feet, and show you exactly where the problem is before anyone mentions digging."
+    ]
+   },
+   {
+    "h": "Clear it, line it or dig it",
+    "p": [
+     "Roots in an otherwise sound clay line can be cut out and kept back with a clearing every year or two, at $289 a time. For some houses that works for a decade. If the camera shows a cracked or offset joint, a liner can often be pulled through the old pipe from the cleanout, with one small pit at most. Where the pipe has collapsed or sagged into a belly, that section has to come out.",
+     "Lining and digging prices depend on depth, length and what’s on top. Lawn is cheaper to open than a driveway, and a brick sidewalk in German Village goes back brick by brick. You get a written flat price for each option, plus the footage, so you can show another plumber. We’d rather you got a second opinion than felt pushed into a big decision on a Saturday."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do I need a camera inspection if the line is clear now?",
+    "a": "If it’s the first backup in years, probably not. If it’s the second this year, or a big tree stands between the house and the street, yes. Clearing tells you the line is open today. The camera tells you why it closed, and whether you’re looking at a $289 clearing every year or a repair."
+   },
+   {
+    "q": "Should I get the sewer scoped before buying a house?",
+    "a": "For any Columbus house built before about 1970, yes. A $199 camera inspection with locating gives you the video, the pipe material, the trouble spots and how deep they are. Most general home inspections skip it. Buyers have used our footage to get a repair credit from the seller before closing."
+   },
+   {
+    "q": "What does a sewer repair usually cost?",
+    "a": "It depends too much on depth and access for one honest number. A short section under the lawn is a different job from a break under a driveway. After the camera we give you a written flat price for each option, and that’s what you pay, even if the digging runs long."
+   },
+   {
+    "q": "My house doesn’t have a cleanout. Is that a problem?",
+    "a": "It makes every clearing harder, because we have to go in through a toilet flange or a roof vent. Some older houses have one buried in the yard or sealed under the basement floor. If yours has none, we can install one outside the foundation, quoted flat once we’ve located the line."
+   }
+  ],
+  "evidence": "camera",
+  "evidence_caption": "What Dan’s camera sees 42 feet out: roots through a clay joint.",
+  "related": [
+   "drain-cleaning",
+   "emergency-plumbing"
+  ]
+ },
+ {
+  "slug": "leak-repair",
+  "name": "Leak repair",
+  "h1": "Leak detection and repair in Columbus",
+  "price": "$249",
+  "price_note": "leak location, credited if we repair",
+  "time": "1–2 hours on site",
+  "lede": "A water bill that crept up, a stain on the ceiling, water running at 2 a.m. We find the leak with listening and thermal tools first, so we open one small spot instead of a whole wall.",
+  "signs": [
+   {
+    "t": "Water bill jumped for no reason",
+    "d": "With no new people or appliances, a bigger bill usually means water is going somewhere."
+   },
+   {
+    "t": "Meter moves with everything off",
+    "d": "Turn off every faucet and watch the small dial on the meter; if it creeps, there’s a leak."
+   },
+   {
+    "t": "A stain on the ceiling",
+    "d": "Under a bathroom it’s often a wax ring or a tub drain, not a supply pipe."
+   },
+   {
+    "t": "Warm spot on the floor",
+    "d": "On a slab, a warm patch you can feel with bare feet often means a hot line leaking underneath."
+   },
+   {
+    "t": "Running water sound at night",
+    "d": "With the house quiet you hear what the day covers: a toilet refilling, or a pipe hissing in a wall."
+   },
+   {
+    "t": "Green crust on copper pipe",
+    "d": "Pinholes in copper often start as small green or blue spots, usually on the hot side."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Rule out the easy ones",
+    "d": "We check every toilet with dye, every faucet, and the water heater’s relief valve. Plenty of high-bill calls end here, with a $135 toilet rebuild."
+   },
+   {
+    "t": "Listen, then look",
+    "d": "Jess uses an acoustic ground microphone to hear the leak through floors and walls, and a thermal camera to see warm water spread. We narrow it to a tile-sized spot."
+   },
+   {
+    "t": "Open small, repair, test",
+    "d": "We cut the smallest opening that reaches the pipe, repair it, and pressure-test the line. The $249 locating fee comes off the repair if we do it."
+   }
+  ],
+  "rates": [
+   {
+    "name": "Leak location, acoustic and thermal",
+    "price": "$249"
+   },
+   {
+    "name": "Toilet rebuild (flapper, fill valve)",
+    "price": "$135"
+   },
+   {
+    "name": "Diagnostic visit",
+    "price": "$89"
+   }
+  ],
+  "sections": [
+   {
+    "h": "Why old pipes leak where they do",
+    "p": [
+     "Galvanized supply lines, common in Columbus houses built before the 1950s, rust from the inside until the threads at a fitting let go, almost always where you can’t see it. Copper from the 1960s through the 1990s lasts longer but can pinhole, especially on hot lines. Some late-1980s and early-1990s suburban houses have gray polybutylene pipe, which fails at its fittings with little warning. Each leaks in its own way, and we know where to listen first.",
+     "Mid-century ranches in Worthington and parts of Upper Arlington were often built on slabs, with copper run underneath. When one of those lines leaks, the water goes into the ground, the bill goes up, and the floor can stay dry for months. That’s where the acoustic gear earns its keep. Gary in Worthington had been told to expect a jackhammered kitchen. Jess opened one square of floor."
+    ]
+   },
+   {
+    "h": "Spot repair or repipe",
+    "p": [
+     "One pinhole in a copper line is a spot repair: cut out a short section, put in new pipe, test it, done. We’ll also tell you what the pipe on either side looks like. If it’s clean, that may be the only leak you see for twenty years. If it’s thin and crusted, or this is your third pinhole in two years, patching it just schedules the next leak, and we’ll say so.",
+     "Galvanized lines are a different story. Once one fitting rusts through, the rest are rarely far behind, and the same rust is why the shower upstairs is weak. We’ll quote a spot repair and a repipe of the exposed lines side by side, both flat, so you can choose. Plenty of people fix the leak now and plan the repipe for spring. That’s a reasonable plan."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How does acoustic leak detection work?",
+    "a": "Water escaping a pressurized pipe makes a hiss that a ground microphone can hear through a floor. We move the sensor across the floor or wall and listen for where the sound peaks. A thermal camera helps on hot lines, where warm water shows up as a bloom. Together they usually narrow a leak to within a foot."
+   },
+   {
+    "q": "What if you can’t find it?",
+    "a": "It’s rare, and it’s usually a very slow leak in a long buried line. If we can’t pinpoint it, we tell you what we ruled out, what we’d try next and what that would cost. We won’t open a wall or a floor on a guess to look busy."
+   },
+   {
+    "q": "Will you fix the drywall or floor you open?",
+    "a": "We cut a clean, square opening and save the piece where we can, so patching is simple. We don’t finish drywall or set tile ourselves, but we’ll tell you the size of the opening before we cut and recommend people who do. Most openings are smaller than a sheet of paper."
+   },
+   {
+    "q": "Will homeowners insurance pay for a leak?",
+    "a": "Often for the water damage, rarely for the pipe itself, and it depends on your policy. We’ll give you photos, the locating report and an itemized invoice, which is what most adjusters ask for. If you can, call your insurer before major cleanup starts."
+   }
+  ],
+  "evidence": "acoustic",
+  "evidence_caption": "The listening tool’s readout over a slab: the signal peaks above the leak, two feet off the kitchen wall.",
+  "related": [
+   "fixtures",
+   "emergency-plumbing"
+  ]
+ },
+ {
+  "slug": "fixtures",
+  "name": "Fixtures",
+  "h1": "Toilet, faucet and fixture repair in Columbus",
+  "price": "$135",
+  "price_note": "toilet rebuild, parts included",
+  "time": "30–45 min on site",
+  "lede": "Running toilets, dripping faucets, a disposal that hums and does nothing. Flat prices, parts on the truck, and we leave the cabinet cleaner than we found it.",
+  "signs": [
+   {
+    "t": "Toilet refills by itself",
+    "d": "A worn flapper lets water seep into the bowl, so the tank tops itself up every half hour."
+   },
+   {
+    "t": "Handle needs jiggling to stop",
+    "d": "The chain catches or the flapper sticks, and sooner or later it runs all night."
+   },
+   {
+    "t": "Faucet drips with handles off",
+    "d": "It’s a worn cartridge or seat, and on older two-handle faucets the parts are often still made."
+   },
+   {
+    "t": "Toilet rocks or seeps",
+    "d": "The wax ring has failed or the flange has rusted, and water is getting under the floor."
+   },
+   {
+    "t": "Disposal hums but won’t turn",
+    "d": "Either something is jammed in it or the motor is done, and we can tell which in two minutes."
+   },
+   {
+    "t": "Low pressure at one faucet",
+    "d": "If only one fixture is weak, it’s the aerator or cartridge, not the pipes in your walls."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Check the shut-offs first",
+    "d": "Plenty of old shut-off valves haven’t been turned in decades and leak or seize when they are. We test them before starting, so a small job stays small."
+   },
+   {
+    "t": "Repair or install, level and sealed",
+    "d": "We rebuild what’s worth rebuilding and install what you bought. Supply lines go in new, and everything is leveled, sealed and run."
+   },
+   {
+    "t": "Test it and clean up",
+    "d": "We run each fixture and check for drips under the sink and around the base. The old parts leave in our truck, not your trash."
+   }
+  ],
+  "rates": [
+   {
+    "name": "Toilet rebuild (flapper, fill valve)",
+    "price": "$135"
+   },
+   {
+    "name": "Faucet install, your faucet",
+    "price": "$165"
+   },
+   {
+    "name": "Garbage disposal supplied and installed",
+    "price": "$329"
+   },
+   {
+    "name": "Sump pump with battery backup",
+    "price": "$895"
+   }
+  ],
+  "sections": [
+   {
+    "h": "Rebuild the toilet or replace it",
+    "p": [
+     "Most running toilets need a $135 rebuild, not a new toilet. We replace the flapper and fill valve, set the water level and check the supply line. That goes for the heavy 1950s and 1960s toilets in a lot of Columbus ranches too, which often outlast what’s sold today. A rebuild makes sense when the tank and bowl aren’t cracked and parts are still made for the model, which they are for nearly every common one.",
+     "Replace it when the china is cracked, the tank sweats and drips onto the floor, or it’s an early 1.6-gallon model from the 1990s that clogs no matter what you do. If the floor around the base is soft, the wax ring has probably been leaking for a while, and we’ll check the flange and subfloor before setting anything new on it. You can supply the toilet, or we’ll quote one we stock."
+    ]
+   },
+   {
+    "h": "Faucets, disposals and stuck shut-offs",
+    "p": [
+     "Bring your own faucet and we’ll install it for $165: old one out, new supply lines, sealed, tested, and the aerator cleaned. If you haven’t bought one yet, pick a brand whose replacement cartridges you can find at a store in town. That saves you a call in five years. A garbage disposal is $329 supplied and installed, connected to your existing switch and dishwasher drain and run before we leave.",
+     "What turns a fixture job into a longer visit is the shut-off valve under the sink. Houses from the 1950s through the 1990s often have multi-turn valves that seize or drip once they’re moved. If yours won’t close, we replace it with a quarter-turn valve and tell you the price first. It’s worth doing anyway. It’s the valve you’ll want to work in a hurry someday."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I supply my own fixtures?",
+    "a": "Yes. Faucets, toilets, shower trim, sinks: buy what you like and we’ll install it. The $165 faucet install assumes your faucet. Our labor is guaranteed for a year either way, and the fixture itself is covered by its maker. If a small part is missing from the box, we usually have it on the truck."
+   },
+   {
+    "q": "Is it worth fixing an old faucet?",
+    "a": "Often. Older two-handle faucets with replaceable seats and stems can be rebuilt for less than a new one, and the solid brass ones are worth keeping. Cheap faucets with plastic cartridges usually aren’t worth the labor. We’ll tell you which kind you have and quote both ways before we touch it."
+   },
+   {
+    "q": "Do you install sump pumps?",
+    "a": "Yes. A sump pump with a battery backup is $895 installed in your existing pit. The backup matters because the storms that fill a sump pit are the same storms that knock out the power. In Dublin and Hilliard, where most basements are finished, we’d recommend the backup to almost anyone."
+   },
+   {
+    "q": "Do you haul away the old fixture?",
+    "a": "Yes, at no charge. Old toilets, faucets and disposals leave in our truck. We put down drop cloths, wear shoe covers inside, and wipe out the cabinet before we go. If you’d rather keep an old fixture for salvage, tell us when you book and we’ll set it aside."
+   }
+  ],
+  "evidence": "flapper",
+  "evidence_caption": "Inside the tank: the old flapper has warped, so water seeps past it into the bowl all day. That’s the $135 rebuild.",
+  "related": [
+   "leak-repair",
+   "drain-cleaning"
+  ]
+ },
+ {
+  "slug": "emergency-plumbing",
+  "name": "Emergency plumbing",
+  "h1": "24/7 emergency plumber in Columbus",
+  "price": "$150",
+  "price_note": "flat after-hours fee",
+  "time": "Answered 24/7, usually there within the hour",
+  "lede": "Burst pipe, sewage in the basement, no water at all. A licensed plumber answers (614) 555-0142 day and night, helps you stop the water, and tells you the fee before a truck leaves.",
+  "signs": [
+   {
+    "t": "Water spraying from a pipe",
+    "d": "Shut off the main first, then call, because every minute of spray soaks floors and ceilings."
+   },
+   {
+    "t": "Sewage coming up a drain",
+    "d": "Stop using every sink, tub and toilet in the house until the main line is cleared."
+   },
+   {
+    "t": "No water anywhere in the house",
+    "d": "Ask a neighbor; if their water is on, your service line, meter or main valve has failed."
+   },
+   {
+    "t": "Water heater leaking from the tank",
+    "d": "Close the cold supply valve on top and turn off the gas or the breaker before you call."
+   },
+   {
+    "t": "Sump pump died in a storm",
+    "d": "If the pit is filling and the pump won’t run, check its breaker, then call before water reaches the floor."
+   },
+   {
+    "t": "You smell gas",
+    "d": "Leave the house, then call Columbia Gas of Ohio’s emergency line from outside before you call us."
+   }
+  ],
+  "steps": [
+   {
+    "t": "Shut off the main",
+    "d": "Find where the water line comes through the basement wall, usually beside the meter. Turn the handle clockwise until it stops; a lever valve takes a quarter turn."
+   },
+   {
+    "t": "Drain the pressure, then call",
+    "d": "Open the lowest faucet in the house to empty the lines. Then call (614) 555-0142, and a licensed plumber picks up and tells you the after-hours fee before dispatching."
+   },
+   {
+    "t": "Repair priced like any visit",
+    "d": "On site, the plumber stops the damage first, then quotes the repair at the same flat price as a weekday. The $150 fee is the only extra."
+   }
+  ],
+  "rates": [
+   {
+    "name": "After-hours fee",
+    "price": "$150"
+   },
+   {
+    "name": "Main line clearing from the cleanout",
+    "price": "$289"
+   },
+   {
+    "name": "Sump pump with battery backup",
+    "price": "$895"
+   },
+   {
+    "name": "Home Plan",
+    "price": "$179/yr"
+   }
+  ],
+  "sections": [
+   {
+    "h": "What the after-hours fee covers",
+    "p": [
+     "After 6 p.m., on Sundays and on holidays, there’s a flat $150 after-hours fee on top of the repair. That’s the whole difference. The repair itself is priced exactly as it would be at 10 a.m. on a Tuesday, so a $289 main line clearing at midnight is $289 plus $150. We tell you the fee on the phone before anyone drives over. Saturday from 8 a.m. to 2 p.m. is regular price.",
+     "Sometimes waiting is the right call, and we’ll say so. A slow drain, a dripping faucet, or a water heater that’s out but not leaking can wait for a regular window, and the plumber on the phone will tell you that rather than sell you a night visit. Home Plan members pay $75 after hours instead of the usual $150, any night of the year."
+    ]
+   },
+   {
+    "h": "Where the shut-off hides in old houses",
+    "p": [
+     "In most Columbus houses the main shut-off is in the basement on the street-side wall, where the water line comes in beside the meter. In 1920s and 1930s houses it’s often an old gate valve with a round handle that hasn’t moved in years. Turn it firmly, but don’t force it with a wrench, or the stem can snap. In slab ranches, look in a utility closet or behind a panel near the water heater.",
+     "If you can’t find it, or it won’t turn, the next shut-off is the curb box, usually under a small round metal lid near the sidewalk. It takes a long key, and pliers won’t do it. Tell us on the phone and we’ll handle it when we arrive. Once things are dry, we can put in a quarter-turn main valve, so next time takes five seconds instead of five minutes."
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is there a trip charge at night?",
+    "a": "No. There’s no trip charge anywhere in our service area, day or night. After hours, the only addition is the flat $150 after-hours fee, which we tell you on the phone. If you approve the repair, the $89 diagnostic is waived, the same as on any other visit."
+   },
+   {
+    "q": "What should I do if I smell gas?",
+    "a": "Don’t call us first. Leave the house without flipping switches or using anything that could spark, and call Columbia Gas of Ohio’s emergency line from outside or from a neighbor’s. Once they’ve made it safe and tagged the appliance, call us and we’ll repair the line or the appliance connection."
+   },
+   {
+    "q": "Who answers the phone at 2 a.m.?",
+    "a": "A licensed Ridgeline plumber, the one on call that night, not an answering service. They’ll ask what’s happening, walk you through shutting off the water or the heater, and tell you honestly whether it needs someone tonight or can wait for a morning window at regular price."
+   },
+   {
+    "q": "How fast can you get here at night?",
+    "a": "Usually within the hour. In the daytime we’re under 15 minutes to Upper Arlington and under 45 to Westerville, the far edge of our map. At night the on-call plumber may be leaving from home, so we give you a real estimate on the phone and text you when they’re on the way."
+   }
+  ],
+  "evidence": "shutoff",
+  "evidence_caption": "A basement main shut-off beside the meter: clockwise until it stops, or a quarter turn if it’s a lever.",
+  "related": [
+   "sewer-lines",
+   "leak-repair"
+  ]
+ }
+]

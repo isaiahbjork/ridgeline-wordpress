@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "upper-arlington",
+    "name": "Upper Arlington",
+    "h1": "Plumber in Upper Arlington, OH",
+    "arrival": "Usually under 15 minutes",
+    "zips": ["43221", "43220"],
+    "hoods": ["Old Arlington", "Country Club", "Miller Park", "Mallway", "Tremont"],
+    "lede": "Our shop is on Fishinger Road, so Upper Arlington is home ground. Trucks leave at 7 a.m., and the first call of the day is often a few streets away.",
+    "notes": [
+      "Upper Arlington was laid out in the 1910s and 1920s, and the oldest streets in Old Arlington and the Country Club area are lined with brick and stone Colonial Revival and Tudor houses from that first wave. Many still have galvanized supply pipe somewhere in the basement and a cast-iron stack that has been in the wall for a hundred years. The calls they produce are steady: weak pressure upstairs, a rusty first draw from the tap, and a galvanized fitting that finally rusts through.",
+      "Further north and west the houses get younger. Post-war ranches and split-levels from the 1950s and 1960s fill whole neighborhoods, many with clay laterals running under maples and oaks that are now sixty years old. Roots in those lines are the most common sewer call we take in the city. Some of those ranches sit on slabs, with copper under the floor, which is where a quiet leak can run for months before the water bill gives it away.",
+      "Upper Arlington houses also tend to have been renovated more than once: kitchens moved, basements finished, a second-floor bath added in the 1980s. So we often find copper, galvanized and PEX in the same basement, and drawings that don’t match what’s in the walls. Before we open anything, we ask what’s been changed. Being close helps too. From dispatch, most Upper Arlington calls get a plumber at the door in under 15 minutes, with no trip charge."
+    ],
+    "calls": [
+      {"service": "sewer-lines", "t": "Roots in clay laterals under old trees", "d": "Sixty-year-old maples and oaks find every joint in the clay pipe between the house and the street."},
+      {"service": "leak-repair", "t": "Rusted galvanized fittings in the basement", "d": "Hundred-year-old supply pipe rusts through at the threads, usually at a joint that’s hard to see."},
+      {"service": "water-heaters", "t": "Water heaters boxed into finished basements", "d": "Swapping a tank behind a finished wall takes planning, and we quote any access work before we start."}
+    ],
+    "nearby": ["grandview-heights", "hilliard"]
+  },
+  {
+    "slug": "grandview-heights",
+    "name": "Grandview Heights",
+    "h1": "Plumber in Grandview Heights, OH",
+    "arrival": "Usually under 20 minutes",
+    "zips": ["43212"],
+    "hoods": ["Grandview Avenue", "Grandview Yard", "Marble Cliff", "Fifth by Northwest"],
+    "lede": "Grandview is small, walkable and mostly built before 1940. That means narrow lots, old pipe and basements that have seen a lot.",
+    "notes": [
+      "Most of Grandview Heights went up between about 1910 and 1940: brick foursquares, bungalows and Craftsman doubles on narrow lots, close to each other and close to the street. A lot of them still run galvanized steel up to the second-floor bathroom and drain through cast iron into a clay lateral. The classic Grandview call is low pressure upstairs, or a shower where the hot side barely trickles while the cold runs fine. That’s rust inside the pipe, not a problem with the city’s water.",
+      "The lots are tight and the trees are old, so the sewer lines take a beating. Roots get into the clay joints under front yards and tree lawns, and because the houses sit so close together, a lateral can run under a shared drive or a neighbor’s walk. We camera and locate before we talk about digging, and we mark the line on the ground so you know exactly whose property it crosses.",
+      "Grandview Yard brought something different: new apartments and townhouses with PEX supply, tankless heaters and builder-grade fixtures. Those calls are simpler, usually a tankless unit that needs descaling, a toilet fill valve or a disposal. Whether you live in a 1920s foursquare off Grandview Avenue or a 2019 townhouse at the Yard, the visit costs the same, and you approve a flat price before any work starts."
+    ],
+    "calls": [
+      {"service": "leak-repair", "t": "Low pressure from old galvanized pipe", "d": "Rust narrows galvanized pipe from the inside until the upstairs shower barely runs."},
+      {"service": "sewer-lines", "t": "Roots under the tree lawn", "d": "Clay laterals under the strip by the curb are where Grandview roots usually get in."},
+      {"service": "drain-cleaning", "t": "Slow tubs with old drum traps", "d": "Many 1920s bathrooms still drain through a drum trap that collects hair and has to be opened from above."}
+    ],
+    "nearby": ["upper-arlington", "clintonville"]
+  },
+  {
+    "slug": "clintonville",
+    "name": "Clintonville",
+    "h1": "Plumber in Clintonville, Columbus",
+    "arrival": "Usually under 25 minutes",
+    "zips": ["43214", "43202"],
+    "hoods": ["Beechwold", "Glen Echo", "Walhalla", "Northmoor", "North Broadway"],
+    "lede": "Clintonville is ravines, big trees and houses from the 1910s through the 1950s. It’s also where we clear more root-filled sewer lines than anywhere else.",
+    "notes": [
+      "Clintonville runs from 1910s foursquares and bungalows near High Street to Cape Cods, Tudors and brick ranches built into the 1950s further north. The ravines around Glen Echo and Walhalla mean steep lots and basements that sit below the street on one side. Nearly all of it was built with clay sewer laterals, and almost every street has silver maples or oaks as old as the houses.",
+      "That combination is why Clintonville is our busiest neighborhood for sewer calls. Water at the basement floor drain, usually on a Saturday or the night before guests arrive, is almost always roots in a clay joint. Some streets had their laterals lined in the last decade under the city’s Blueprint Columbus program. If yours was, the camera shows the liner right away, and that changes what we recommend.",
+      "Inside, expect galvanized supply in the older houses and a mix of galvanized and copper wherever someone did part of a repipe. Basements here were often finished in the 1970s with paneling over the pipes, so a leak can run for weeks before anyone sees it. We use acoustic locating before opening a wall, and we know to check behind the paneling near the laundry first."
+    ],
+    "calls": [
+      {"service": "sewer-lines", "t": "Floor drain backing up into the basement", "d": "Roots in the clay lateral block the main, and the floor drain is the lowest place for the water to go."},
+      {"service": "leak-repair", "t": "Hidden leaks behind basement paneling", "d": "Finished basements from the 1970s hide old supply lines, so the leak shows up on the water bill first."},
+      {"service": "drain-cleaning", "t": "Slow kitchen lines in old cast iron", "d": "Decades of grease and scale narrow the kitchen branch until it backs up every few months."}
+    ],
+    "nearby": ["worthington", "grandview-heights"]
+  },
+  {
+    "slug": "german-village",
+    "name": "German Village",
+    "h1": "Plumber in German Village, Columbus",
+    "arrival": "Usually under 25 minutes",
+    "zips": ["43206", "43215"],
+    "hoods": ["German Village", "Schiller Park", "Brewery District", "Schumacher Place", "Merion Village"],
+    "lede": "Brick cottages from the 1800s, brick sidewalks and brick streets. Every plumbing job here has to respect all three.",
+    "notes": [
+      "German Village is mostly brick cottages and narrow houses built from the 1840s to about 1900, long before indoor plumbing was standard. Everything in them was added later, often more than once: a 1920s bathroom, a 1960s kitchen, a 1990s renovation. That leaves cast iron, galvanized, copper and plastic, sometimes on the same run. Basements are often low stone or brick cellars, and some back additions have only a crawlspace under them.",
+      "The sewer laterals here are some of the oldest in the city, with joints that have shifted a little every winter for a century, under brick sidewalks the neighborhood rightly expects to look the same afterward. When a lateral has to be opened, we lift and stack the bricks and relay them. Wherever the camera says a liner will work, we line from the cleanout instead, so the digging stays small.",
+      "The houses are close together and the streets are narrow, so we plan parking before we arrive and carry everything in at once. Exterior changes in the historic district go through the German Village Commission, so a new vent or cleanout cap that shows from the street may need approval. We’ll tell you when a job touches that, and what it involves, before we start."
+    ],
+    "calls": [
+      {"service": "sewer-lines", "t": "Old laterals under brick sidewalks", "d": "We camera and locate first, then line from the cleanout where we can, so the bricks stay put."},
+      {"service": "emergency-plumbing", "t": "Frozen pipes in exterior brick walls", "d": "Supply lines in old brick walls and unheated back additions freeze in the first hard cold snap."},
+      {"service": "leak-repair", "t": "Leaks where old pipe meets new", "d": "Joints between galvanized and copper corrode first, especially where someone skipped the dielectric fitting."}
+    ],
+    "nearby": ["bexley", "grandview-heights"]
+  },
+  {
+    "slug": "bexley",
+    "name": "Bexley",
+    "h1": "Plumber in Bexley, OH",
+    "arrival": "Usually under 30 minutes",
+    "zips": ["43209"],
+    "hoods": ["Bullitt Park", "Jeffrey Park", "Main Street", "Capital University area"],
+    "lede": "Bexley’s big 1910s to 1930s houses have plumbing on three floors and sewer lines under some of the oldest trees in Columbus. We take our time with both.",
+    "notes": [
+      "Bexley has some of the most substantial housing in central Ohio: large Tudors, Colonials and Georgian Revival houses from the 1910s through the 1930s, many with baths on the second and third floors and a small half bath off the kitchen. That means long cast-iron stacks, long runs of galvanized or early copper supply, and plenty of places for pressure and drainage to go wrong. A third-floor shower with weak pressure is a Bexley classic.",
+      "The tree canopy is a big part of why people live here, and it’s hard on sewer lines. Mature oaks, maples and sycamores send roots into clay laterals that run a long way from deep setbacks to the street. A long lateral means a longer camera run and more joints for roots to find. We locate any problem along the full length before recommending anything, and we know which part of a deep front lawn is worth opening.",
+      "Many Bexley houses have been carefully restored, so we work like it: drop cloths on the stairs, shoe covers inside, and access panels found before any wall is opened. When an old fixture can be rebuilt rather than replaced, such as a pedestal sink faucet or a clawfoot tub drain, we’ll say so and quote both. Bexley is usually under 30 minutes from our shop, and there’s no trip charge."
+    ],
+    "calls": [
+      {"service": "sewer-lines", "t": "Long clay laterals under mature trees", "d": "Deep setbacks mean long sewer runs, and roots find the joints anywhere along them."},
+      {"service": "fixtures", "t": "Rebuilding original faucets and tub drains", "d": "Old brass fixtures are often worth rebuilding, and we price that against replacement before we start."},
+      {"service": "leak-repair", "t": "Weak pressure on the upper floors", "d": "Long runs of old galvanized pipe up to the third floor lose pressure to rust and buildup."}
+    ],
+    "nearby": ["german-village", "clintonville"]
+  },
+  {
+    "slug": "dublin",
+    "name": "Dublin",
+    "h1": "Plumber in Dublin, OH",
+    "arrival": "Usually under 20 minutes",
+    "zips": ["43016", "43017"],
+    "hoods": ["Muirfield Village", "Historic Dublin", "Bridge Park", "Tartan West", "Ballantrae"],
+    "lede": "Dublin is mostly 1970s to 2000s houses with finished basements, which makes sump pumps, water heaters and shut-off valves the calls we take most.",
+    "notes": [
+      "Historic Dublin along the Scioto has a handful of older stone and frame buildings, but most of Dublin was built from the 1970s on. Muirfield Village came first, then the subdivisions of the 1990s and 2000s. These houses don’t have clay sewer lines or galvanized pipe. They have their own problems: original copper or early plastic supply, gray polybutylene in some late-1980s builds, builder-grade fixtures and shut-offs, and water heaters on their second or third replacement.",
+      "Almost every Dublin house has a finished basement, and a lot of them have a sump pump nobody thinks about until a June storm. A failed pump under carpet and drywall makes for an expensive weekend. We install sump pumps with a battery backup for $895, and on any basement visit we’ll test the old pump if you ask. If it’s more than about ten years old, we’ll tell you.",
+      "Many Dublin homes have tankless heaters or power-vented tanks, and both need more care on hard water than the old atmospheric tanks did. A tankless unit showing an error code usually needs a descale and a filter cleaning, not replacement. Bridge Park and the newer condos bring the other common call: a running toilet or a dripping faucet, fixed at a flat price in under an hour."
+    ],
+    "calls": [
+      {"service": "fixtures", "t": "Sump pumps and battery backups", "d": "Finished basements make a failed pump expensive, and the backup covers storms that knock out the power."},
+      {"service": "water-heaters", "t": "Tankless descaling and error codes", "d": "Hard water scales the heat exchanger, and a descale usually clears the code without new parts."},
+      {"service": "leak-repair", "t": "Polybutylene and early plastic supply lines", "d": "Some late-1980s houses still have gray polybutylene pipe, which tends to fail at its fittings."}
+    ],
+    "nearby": ["hilliard", "worthington"]
+  },
+  {
+    "slug": "hilliard",
+    "name": "Hilliard",
+    "h1": "Plumber in Hilliard, OH",
+    "arrival": "Usually under 20 minutes",
+    "zips": ["43026"],
+    "hoods": ["Old Hilliard", "Hilliard Green", "Heritage Lakes", "Britton Farms"],
+    "lede": "Hilliard grew fast in the 1990s, and those houses are now at the age where the original parts give out together.",
+    "notes": [
+      "Old Hilliard, around Main Street and the railroad, has a core of older frame houses with the same clay laterals and galvanized pipe we see in Columbus. Most of Hilliard, though, is subdivisions built from the late 1980s through the 2000s: two-story Colonials and ranches with basements, copper or CPVC supply, PVC drains and a builder’s water heater in the corner. Those houses are now thirty-odd years old, and the parts that came with them are wearing out on schedule.",
+      "The most common Hilliard call is a water heater. Most of these houses are on their second tank, and that one is now ten or more years old. Before anyone sells you a replacement, check the simple parts. Mike and Lauren’s heater needed a $189 thermocouple, not an $1,850 tank, and it still had years left. We test first, read the serial number for the age, and give you both prices if there’s a real choice.",
+      "The other Hilliard pattern is the original shut-off valves. Builder-grade multi-turn valves under sinks and toilets, and the main valve in the basement, seize after thirty years and drip once they’re finally turned. We can swap them for quarter-turn valves during other work, and we always check the main before we start a job, so a small repair can’t turn into a wet basement."
+    ],
+    "calls": [
+      {"service": "water-heaters", "t": "Second water heaters reaching the end", "d": "Most 1990s houses are on their second tank, and that one is now ten years old or more."},
+      {"service": "fixtures", "t": "Seized builder-grade shut-off valves", "d": "Multi-turn valves from the 1990s stick or drip once moved, so we swap them for quarter-turn valves."},
+      {"service": "emergency-plumbing", "t": "Sump pump failures in spring storms", "d": "Original and second-generation pumps tend to quit during the heavy rain that needs them most."}
+    ],
+    "nearby": ["dublin", "upper-arlington"]
+  },
+  {
+    "slug": "worthington",
+    "name": "Worthington",
+    "h1": "Plumber in Worthington, OH",
+    "arrival": "Usually under 30 minutes",
+    "zips": ["43085", "43235"],
+    "hoods": ["Old Worthington", "Colonial Hills", "Rush Creek Village", "Worthington Hills", "Worthington Estates"],
+    "lede": "Worthington runs from 1800s houses near the village green to mid-century ranches on slabs. Each one leaks and clogs in its own way.",
+    "notes": [
+      "Old Worthington around the village green has some of the oldest houses in central Ohio, with plumbing added and updated over a century or more. Colonial Hills, south of the old village, was built mostly in the 1940s and 1950s: brick Cape Cods and small Colonials, many with cast-iron drains and clay laterals under big street trees. We camera-inspect before recommending any sewer work here, because a lot of these lines are worth clearing, not replacing.",
+      "Worthington also has plenty of 1950s and 1960s ranches built on concrete slabs, with copper supply lines buried under the floor. When one of those lines leaks, the floor stays dry and the water bill climbs. That’s where acoustic leak location matters. Jess can usually narrow a slab leak to one spot, so we open a single square of floor instead of a whole room.",
+      "North of the old village, Worthington Hills and Worthington Estates are mostly 1960s to 1980s houses, some with their original fixtures and shut-offs still in service. The calls are familiar: a water heater past fifteen years, a toilet that runs all night, a main valve that won’t fully close. The water is moderately hard here too, so a yearly heater flush pays for itself."
+    ],
+    "calls": [
+      {"service": "leak-repair", "t": "Slab leaks under mid-century ranches", "d": "Copper lines under the slab leak out of sight, and we find them by sound before opening the floor."},
+      {"service": "sewer-lines", "t": "Clay laterals in Colonial Hills", "d": "Post-war clay lines under big street trees collect roots, and the camera tells us if clearing is enough."},
+      {"service": "water-heaters", "t": "Water heaters well past fifteen years", "d": "An old tank gets a straight answer on whether a part or a new heater makes more sense."}
+    ],
+    "nearby": ["clintonville", "westerville"]
+  },
+  {
+    "slug": "westerville",
+    "name": "Westerville",
+    "h1": "Plumber in Westerville, OH",
+    "arrival": "Usually under 45 minutes",
+    "zips": ["43081", "43082"],
+    "hoods": ["Uptown Westerville", "Annehurst", "Highlands", "Genoa Township"],
+    "lede": "Westerville is the far edge of our map, usually under 45 minutes from the shop. We give you an honest arrival time when you book, and there’s no trip charge.",
+    "notes": [
+      "Uptown Westerville, around State Street and Otterbein University, has houses from the late 1800s and early 1900s with the same cast iron, galvanized pipe and clay laterals we see in Clintonville. Around that core the town grew in rings: mid-century ranches and split-levels close in, then large subdivisions from the 1980s through the 2000s heading out toward Genoa Township. So a Westerville call can mean a hundred-year-old drain or a thirty-year-old water heater.",
+      "Hard water wears things out here. We see tanks with scale-packed bottoms and anode rods eaten down to the wire well before the tank’s age says they should be. Faucet cartridges, toilet fill valves and showerheads crust up too. A $129 flush and inspection once a year, or the Home Plan, which includes one, does more for a Westerville water heater than anything else we offer.",
+      "Because Westerville is the farthest town we cover, we plan routes so the plumber headed your way isn’t crossing the county twice, and a morning window is easiest to keep. For emergencies, the on-call plumber gives you an honest arrival time on the phone, and in a big storm that can run past 45 minutes. Shut off the main while you wait. There is no trip charge, here or anywhere in our area."
+    ],
+    "calls": [
+      {"service": "water-heaters", "t": "Scale-packed tanks and spent anode rods", "d": "Hard water shortens a heater’s life, and a yearly flush and anode check win some of it back."},
+      {"service": "fixtures", "t": "Crusted faucet cartridges and fill valves", "d": "Mineral buildup makes faucets drip and toilets run, and most fixes are flat-priced from the truck."},
+      {"service": "sewer-lines", "t": "Root clogs in Uptown’s older sewer lines", "d": "The older streets near State Street have clay laterals with the same root trouble as Clintonville."}
+    ],
+    "nearby": ["worthington", "clintonville"]
+  },
+  {
+    "slug": "grove-city",
+    "name": "Grove City",
+    "h1": "Plumber in Grove City, OH",
+    "arrival": "Usually under 30 minutes",
+    "zips": ["43123"],
+    "hoods": ["Town Center", "Pinnacle", "Beulah Park"],
+    "lede": "Ridgeline started in a Grove City garage in 2009, with one truck. Some of the first people Tom Reyes worked for still call the same number.",
+    "notes": [
+      "Tom Reyes ran Ridgeline out of his garage in Grove City for its first ten years, until the shop moved to Fishinger Road in 2019. So the earliest Ridgeline jobs were here: water heaters, running toilets and basement drains for neighbors who had heard there was a plumber down the street who wasn’t paid on commission. We know Grove City’s houses well because we started on them.",
+      "The older part of town around Broadway has houses from the early and middle 1900s, many with clay laterals and some galvanized pipe. Most of Grove City, though, is newer: ranches and two-stories from the 1960s and 1970s, then subdivisions from the 1990s and 2000s. Those newer houses are now at the same wear points as Hilliard’s: second water heaters, sump pumps past their prime, and builder-grade shut-off valves that seize.",
+      "Beulah Park, where the old racetrack was, has been rebuilt as a new neighborhood, and its houses bring the calls new houses bring: a fixture that worked loose, a tankless heater that wasn’t set up properly, a disposal. The visit costs the same as in any older house, with no trip charge and a flat price before work starts. Grove City is usually under 30 minutes from the shop."
+    ],
+    "calls": [
+      {"service": "water-heaters", "t": "Second water heaters in 1990s houses", "d": "The replacement tanks that went in around 2010 are now near the end, so we test before quoting a new one."},
+      {"service": "fixtures", "t": "Running toilets and worn fill valves", "d": "A $135 rebuild fixes most of them, and we check the shut-off while we’re there."},
+      {"service": "sewer-lines", "t": "Clay laterals near old Broadway", "d": "The older blocks near Broadway have clay sewer lines that collect roots like Columbus’s older neighborhoods."}
+    ],
+    "nearby": ["hilliard", "german-village"]
+  }
+]

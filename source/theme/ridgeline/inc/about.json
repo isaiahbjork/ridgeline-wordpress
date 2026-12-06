@@ -1,0 +1,29 @@
+{
+  "timeline": [
+    {"year": "2009", "t": "One truck, one garage", "d": "Tom Reyes leaves a commission-paid franchise and starts Ridgeline from his garage in Grove City."},
+    {"year": "2012", "t": "Marcus joins", "d": "Marcus Tate signs on as our first hire, and he’s still the senior plumber, still on salary."},
+    {"year": "2016", "t": "First sewer camera", "d": "We buy our first sewer camera, so customers see the problem before they pay to fix it."},
+    {"year": "2018", "t": "Ana takes over the office", "d": "Ana Reyes takes over dispatch and the phones, and starts texting arrival windows instead of calling."},
+    {"year": "2019", "t": "Shop moves to Fishinger Road", "d": "The garage gets too small, and the shop and trucks move to 3456 Fishinger Road, Upper Arlington."},
+    {"year": "2021", "t": "The Home Plan starts", "d": "$179 a year buys an annual inspection, heater flush and camera pass, plus 15% off repairs."},
+    {"year": "2026", "t": "Eleven trucks, 14 plumbers", "d": "Same phone number as 2009, same flat prices posted online, and every plumber still on salary."}
+  ],
+  "crew": [
+    {"name": "Marcus Tate", "role": "Senior plumber", "license": "Ohio master plumber", "since": "2012", "note": "Call him for old-house repipes and the problems two other plumbers couldn’t figure out."},
+    {"name": "Jess Moreno", "role": "Sewer and leak specialist", "license": "Journeyman", "since": "2017", "note": "Finds slab leaks by sound and opens one square of floor, not the whole kitchen."},
+    {"name": "Dan Kovach", "role": "Sewer camera and locating", "license": "Journeyman", "since": "2016", "note": "Ask for Dan if you want to see your sewer line before you decide anything."},
+    {"name": "Luis Ortega", "role": "Water heaters", "license": "Journeyman", "since": "2019", "note": "Tests the parts before he talks tanks, and handles the permit and inspection on every install."},
+    {"name": "Ana Reyes", "role": "Office and dispatch", "license": "", "since": "2018", "note": "Books your window, texts you the plumber’s name, and answers for anything that goes wrong."}
+  ],
+  "guarantee": {
+    "title": "Our guarantee, in plain English",
+    "terms": [
+      "Repairs are guaranteed for one year, parts and labor, from the day we finish.",
+      "New water heaters get the maker’s warranty plus our own two-year labor warranty.",
+      "If our work fails inside the guarantee, the return visit and the fix cost you nothing.",
+      "The flat price you approve is the price you pay, even if the job runs long.",
+      "Fixtures you supply carry their maker’s warranty, and our installation labor is still covered for a year."
+    ]
+  },
+  "phone_line": "Call (614) 555-0142 at any hour and a licensed Ridgeline plumber answers, not an answering service. They’ll help you shut the water off, tell you the $150 after-hours fee up front, and say honestly if it can wait for morning."
+}

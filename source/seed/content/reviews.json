@@ -1,0 +1,219 @@
+[
+ {
+  "name": "Dana R.",
+  "town": "Clintonville",
+  "service": "sewer-lines",
+  "job": "Main line clearing, $289",
+  "month": "March",
+  "rating": 5,
+  "text": "Our basement drain backed up the night before a family party. Marcus was there by 8 a.m., showed us the roots on the camera, and had it running clear before lunch. Price was exactly what he quoted."
+ },
+ {
+  "name": "Mike & Lauren P.",
+  "town": "Hilliard",
+  "service": "water-heaters",
+  "job": "Thermocouple replacement, $189",
+  "month": "March",
+  "rating": 5,
+  "text": "Two other companies wanted to sell us a new water heater. Ridgeline replaced a $40 thermocouple and told us the tank had six good years left."
+ },
+ {
+  "name": "Priya S.",
+  "town": "Dublin",
+  "service": "fixtures",
+  "job": "Faucet install, $165",
+  "month": "February",
+  "rating": 5,
+  "text": "Booked online on a Sunday night, got a text with a Monday window, and the plumber wore shoe covers the whole time. Small thing, says a lot."
+ },
+ {
+  "name": "Gary T.",
+  "town": "Worthington",
+  "service": "leak-repair",
+  "job": "Leak location, $249",
+  "month": "January",
+  "rating": 5,
+  "text": "She found the leak under the slab with a listening tool and opened one square of floor. One. Our old plumber wanted to jackhammer the kitchen."
+ },
+ {
+  "name": "Ruth K.",
+  "town": "German Village",
+  "service": "emergency-plumbing",
+  "job": "Burst pipe, $150 after-hours fee",
+  "month": "January",
+  "rating": 5,
+  "text": "A pipe in the back wall of our 1880s house split on a Sunday morning in January. The plumber who answered talked me through the shut-off before he got in the truck. The repair cost what it would on a weekday, plus the $150 he told me about on the phone."
+ },
+ {
+  "name": "Kevin O.",
+  "town": "Grandview Heights",
+  "service": "drain-cleaning",
+  "job": "Drain cleaning, $149",
+  "month": "June",
+  "rating": 4,
+  "text": "Our window was 10 to 12 and the plumber got here at 12:40, with no call or text to say he was running late. The work itself was good. He cleared our 1920s tub drain, showed me the old drum trap, and charged what was quoted. Just tell people when you’re late.",
+  "reply": "Fair point, and that one’s on us. We now text the moment a plumber’s running late, so nobody is left watching the window."
+ },
+ {
+  "name": "Hannah B.",
+  "town": "Bexley",
+  "service": "sewer-lines",
+  "job": "Sewer camera inspection, $199",
+  "month": "May",
+  "rating": 5,
+  "text": "We had Dan scope the sewer before closing on a 1926 house. He found a cracked clay joint 38 feet out, marked the spot on the lawn and sent us the video. The seller credited the repair. Best $199 of the whole purchase."
+ },
+ {
+  "name": "Ellen M.",
+  "town": "Upper Arlington",
+  "service": "water-heaters",
+  "job": "50-gallon gas water heater, $1,850",
+  "month": "October",
+  "rating": 5,
+  "text": "Our tank was 16 years old and finally leaking. Luis had the new one in by early afternoon, pulled the permit, and came back for the inspection so I didn’t have to take another morning off. The quote was the bill."
+ },
+ {
+  "name": "Hodan A.",
+  "town": "Westerville",
+  "service": "emergency-plumbing",
+  "job": "Sump pump with battery backup, $895",
+  "month": "April",
+  "rating": 5,
+  "text": "Sump pump quit during the April storms with the pit filling fast. They had someone here in about 40 minutes on a Saturday morning, at regular price. New pump and battery backup for $895 as quoted, and the backup already carried us through an outage in May."
+ },
+ {
+  "name": "Denise H.",
+  "town": "Grove City",
+  "service": "fixtures",
+  "job": "Toilet rebuild, $135",
+  "month": "August",
+  "rating": 5,
+  "text": "Tom fixed our water heater back when Ridgeline was one truck, so we called again. The upstairs toilet had been running for weeks. Rebuilt in half an hour for $135, and the plumber pointed out our shut-off was seized without pushing us to replace it that day."
+ },
+ {
+  "name": "Carlos V.",
+  "town": "Worthington",
+  "service": "drain-cleaning",
+  "job": "Drain cleaning, $149",
+  "month": "September",
+  "rating": 5,
+  "text": "The kitchen sink in our Colonial Hills house backs up about once a year. Marcus cleared it, ran the camera to show us the cast iron is scaled but sound, and said to call again next year rather than replace anything. Appreciated not being sold a repipe."
+ },
+ {
+  "name": "Aisha N.",
+  "town": "Dublin",
+  "service": "leak-repair",
+  "job": "Leak location, $249",
+  "month": "November",
+  "rating": 5,
+  "text": "Our water bill nearly doubled with nothing new in the house. Jess ruled out the toilets first, then found a pinhole in a copper line above the finished basement ceiling with her listening tool. She cut a hole about the size of a paperback, and the $249 came off the repair bill."
+ },
+ {
+  "name": "Hannah W.",
+  "town": "Clintonville",
+  "service": "drain-cleaning",
+  "job": "Drain cleaning, $149",
+  "month": "April",
+  "rating": 5,
+  "text": "Kitchen sink had been slow since Thanksgiving. Jess cleared it in about forty minutes, ran the camera, and showed me the grease ring at the elbow behind the wall. Then told me to stop pouring bacon fat down it. Fair."
+ },
+ {
+  "name": "Rob and Teresa M.",
+  "town": "Hilliard",
+  "service": "sewer-lines",
+  "job": "Sewer camera inspection, $199",
+  "month": "May",
+  "rating": 5,
+  "text": "We were buying a 1994 house and wanted the sewer line checked before closing. Dan ran the camera, marked one offset joint, and emailed the video that afternoon. We used it in the negotiation."
+ },
+ {
+  "name": "Claire D.",
+  "town": "German Village",
+  "service": "leak-repair",
+  "job": "Leak location, $249",
+  "month": "June",
+  "rating": 5,
+  "text": "Brown stain on the ceiling under the second-floor bath. They found a weeping fitting behind the tub access panel, so nobody had to cut the plaster. The $249 came off the repair."
+ },
+ {
+  "name": "Sam K.",
+  "town": "Grandview Heights",
+  "service": "fixtures",
+  "job": "Toilet rebuild, $135",
+  "month": "July",
+  "rating": 5,
+  "text": "Running toilet for weeks. Flat $135 for a new fill valve and flapper, done in half an hour. He also showed me the shut-off behind the tank, which I didn't know actually turned."
+ },
+ {
+  "name": "Denise L.",
+  "town": "Bexley",
+  "service": "water-heaters",
+  "job": "50-gallon gas water heater, $1,850",
+  "month": "August",
+  "rating": 5,
+  "text": "Our tank was sixteen years old and finally leaking. Luis had the new one in by 2 p.m., pulled the permit, and came back for the inspection. The quote was the bill, to the dollar."
+ },
+ {
+  "name": "Marty F.",
+  "town": "Upper Arlington",
+  "service": "emergency-plumbing",
+  "job": "After-hours call, $150 fee",
+  "month": "January",
+  "rating": 5,
+  "text": "Pipe split in the crawl space during the cold snap. Called at 11 p.m., a plumber picked up, talked me to the shut-off, and was here in forty minutes. The $150 fee was mentioned before he left the house."
+ },
+ {
+  "name": "Jen O.",
+  "town": "Westerville",
+  "service": "drain-cleaning",
+  "job": "Main line clearing, $289",
+  "month": "September",
+  "rating": 5,
+  "text": "Floor drain backed up every time the washer ran. They cleared it from the cleanout and showed us roots on the camera at 52 feet. No pressure to dig anything up that day, just the options in writing."
+ },
+ {
+  "name": "Luke B.",
+  "town": "Grove City",
+  "service": "sewer-lines",
+  "job": "Main line clearing, $289",
+  "month": "October",
+  "rating": 5,
+  "text": "Second time in two years with roots in the line. Instead of pushing a replacement, they suggested a yearly clearing and explained when that stops making sense. Honest about the trade-off."
+ },
+ {
+  "name": "Aisha N.",
+  "town": "Clintonville",
+  "service": "water-heaters",
+  "job": "Water heater flush, $129",
+  "month": "November",
+  "rating": 5,
+  "text": "Booked the flush after reading the water heater page. He drained a bucket of sediment, tested the relief valve, and said the anode had a couple of years left. Didn't try to sell me a tank."
+ },
+ {
+  "name": "Pete V.",
+  "town": "German Village",
+  "service": "emergency-plumbing",
+  "job": "Main line clearing, $289",
+  "month": "March",
+  "rating": 5,
+  "text": "Sewage came up in the basement on a Tuesday morning. They answered on the second ring and had someone here before ten. Regular price because it was office hours, which I didn't expect."
+ },
+ {
+  "name": "Grace H.",
+  "town": "Bexley",
+  "service": "fixtures",
+  "job": "Garbage disposal, $329",
+  "month": "May",
+  "rating": 5,
+  "text": "Disposal died the day before a dinner party. They had one on the truck, put it in, and hauled the old one away. $329, same as the website."
+ },
+ {
+  "name": "Tom A.",
+  "town": "Upper Arlington",
+  "service": "leak-repair",
+  "job": "Leak location, $249",
+  "month": "October",
+  "rating": 5,
+  "text": "Water bill went from $60 to $140. Jess found a pinhole in the copper above the basement ceiling with the listening tool and fixed it the same visit."
+ }
+]
