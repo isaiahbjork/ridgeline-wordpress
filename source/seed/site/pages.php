@@ -1,5 +1,5 @@
 <?php
-/** Round 3 page bodies: one closing band per page, intros that fill their width, no repeated blocks. */
+/** Page bodies: one closing band per page, intros that fill their width, no repeated blocks. */
 function r3_pat( ...$slugs ) {
 	return implode( "\n\n", array_map( function ( $s ) { return '<!-- wp:pattern {"slug":"ridgeline/' . $s . '"} /-->'; }, $slugs ) );
 }

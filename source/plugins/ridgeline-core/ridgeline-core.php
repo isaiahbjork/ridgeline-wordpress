@@ -3,7 +3,7 @@
  * Plugin Name: Ridgeline Core
  * Description: Site functionality that should survive a theme change: Services and Service Area post types (ACF fields), their shortcodes, WooCommerce and Contact Form 7 tweaks.
  * Version: 1.1.0
- * Author: Isaiah B.
+ * Author: Isaiah Bjorklund
  * Requires Plugins: advanced-custom-fields
  * Text Domain: ridgeline-core
  */

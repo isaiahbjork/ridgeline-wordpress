@@ -17,7 +17,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 # slot: (source file, aspect w/h, focal x 0-1, focal y 0-1, widths)
 SLOTS = {
-    # Home hero (round 4): Dan at the open van door on a brick German Village sidewalk (Flow edit of the Jess frame).
+    # Home hero: Dan at the open van door on a brick German Village sidewalk (Flow edit of the Jess frame).
     "hero":        ("van-german-village-dan.jpg", 4 / 5, 0.5, 0.5, [640, 960, 1280]),
     "hero-phone":  ("van-german-village-dan.jpg", 4 / 3, 0.5, 0.5, [480, 800, 1170]),
     "van":         ("van-german-village-retouched.jpg", 4 / 5, 0.5, 0.5, [480, 800]),

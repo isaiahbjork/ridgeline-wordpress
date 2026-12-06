@@ -1,5 +1,5 @@
 <?php
-/** Round 3: the booking form as a two-step scheduler (step 2 is revealed by JS; without JS it is one long form). */
+/** The booking form as a two-step scheduler (step 2 is revealed by JS; without JS it is one long form). */
 $cf7  = get_posts( array( 'post_type' => 'wpcf7_contact_form', 'title' => 'Book a visit', 'numberposts' => 1 ) );
 $form = WPCF7_ContactForm::get_instance( $cf7[0]->ID );
 $form->set_properties( array(

@@ -1,8 +1,8 @@
 <?php
 /**
- * Round 3 content: service pages, town pages and reviews from seed/content/*.json.
+ * Content: service pages, town pages and reviews from seed/content/*.json.
  * Bodies are ordinary blocks (headings, paragraphs, lists, details) so the office edits them in the block editor.
- * Run: ./wp-cli.sh eval-file /work/seed/r3/content.php   (safe to re-run)
+ * Run: ./wp-cli.sh eval-file /work/seed/site/content.php   (safe to re-run)
  */
 $dir = '/work/seed/content/';
 $J   = function ( $f ) use ( $dir ) { return json_decode( file_get_contents( $dir . $f ), true ); };

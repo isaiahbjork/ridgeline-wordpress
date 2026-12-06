@@ -18,8 +18,8 @@ docker exec rl-wp chown -R www-data:www-data /var/www/html/wp-content/plugins/ri
 ./wp-cli.sh plugin activate ridgeline-core
 ./wp-cli.sh option update woocommerce_hooked_blocks_version no
 ./wp-cli.sh eval-file /work/seed/seed.php
-# Round 3: service and town pages, reviews, page bodies, the two-step booking form, the Elementor Home Plan.
-for f in content pages book-page cf7 legal shop-meta og elementor; do ./wp-cli.sh eval-file "/work/seed/r3/$f.php"; done
+# Service and town pages, reviews, page bodies, the two-step booking form, the Elementor Home Plan.
+for f in content pages book-page cf7 legal shop-meta og elementor; do ./wp-cli.sh eval-file "/work/seed/site/$f.php"; done
 ./wp-cli.sh rewrite flush
 ./wp-cli.sh post delete "$(./wp-cli.sh post list --post_type=wpcf7_contact_form --title='Contact form 1' --field=ID)" --force || true
 echo "Ready: http://localhost:8088  (admin: http://localhost:8088/wp-admin, user ridgeline, password $ADMIN_PASSWORD)"

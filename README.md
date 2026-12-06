@@ -64,3 +64,5 @@ cd source
 ## Credits
 
 The crew and job photos were generated in Google Flow and art-directed for the site; they are not photos of real people. The house, street and pipe photos are from Unsplash (Unsplash License). Big Shoulders Display and IBM Plex are SIL OFL. See [source/CREDITS.md](source/CREDITS.md).
+
+Designed and built by [Isaiah Bjorklund](https://isaiahbjork.com).
